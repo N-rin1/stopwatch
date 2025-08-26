@@ -1,0 +1,17 @@
+@charset "UTF-8";
+h1 {
+  font-size: 24px;
+  text-align: center;
+}
+
+p {
+  font-size: 20px;
+  text-align: center;
+}
+
+.container {
+  margin: 0 auto;
+  background: #57dbdd;
+  width: fit-content;
+  padding: 20px;
+}
