@@ -1,0 +1,15 @@
+@charset "UTF-8";
+#result{
+    width: 205px;
+    font-size: 30px;
+    text-align: right;
+}
+button{
+    font-size: 30px;
+    width: 50px;
+    height: 50px;
+}
+
+.clear,.equal{
+    width: 105px;
+}
